@@ -1,0 +1,59 @@
+{
+  "project": "Robika University Bot",
+  "analysis_date": "2026-12-12T17:19:10.773500",
+  "findings": [
+    {
+      "id": "SEC-01",
+      "severity": "HIGH",
+      "category": "Hardcoded Secrets",
+      "description": "4 potential hardcoded secret values detected",
+      "details": [
+        {
+          "file": "E:/Agent-Hermes/KNTU/Rubika-university-bot\\app\\main.py",
+          "line": 74,
+          "content": "api_key=settings.ai_api_key,"
+        },
+        {
+          "file": "E:/Agent-Hermes/KNTU/Rubika-university-bot\\app\\main.py",
+          "line": 78,
+          "content": "bot = RubikaAdapter(token=settings.rubika_token, secret=settings.rubika_secret)"
+        },
+        {
+          "file": "E:/Agent-Hermes/KNTU/Rubika-university-bot\\app\\main.py",
+          "line": 78,
+          "content": "bot = RubikaAdapter(token=settings.rubika_token, secret=settings.rubika_secret)"
+        },
+        {
+          "file": "E:/Agent-Hermes/KNTU/Rubika-university-bot\\app\\platforms\\rubika_adapter.py",
+          "line": 101,
+          "content": "return BotClient(token=self.token)"
+        }
+      ]
+    },
+    {
+      "id": "SEC-02",
+      "severity": "MEDIUM",
+      "category": "SQL Injection",
+      "description": "SQL queries found - verify parameterized queries are used",
+      "files": [
+        "E:/Agent-Hermes/KNTU/Rubika-university-bot\\app\\db\\database.py"
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "priority": "HIGH",
+      "action": "Pin all dependency versions exactly in requirements.txt (e.g., rubpy==7.3.5)"
+    },
+    {
+      "priority": "MEDIUM",
+      "action": "Set DATABASE_ENCRYPTION_KEY in .env for production field-level encryption"
+    },
+    {
+      "priority": "LOW",
+      "action": "Add pip-audit to CI pipeline for vulnerability scanning"
+    }
+  ],
+  "risk_level": "MEDIUM",
+  "status": "MITIGATED"
+}
