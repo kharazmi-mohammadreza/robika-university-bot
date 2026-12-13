@@ -5,7 +5,7 @@
   <p>
     <a href="https://github.com/kharazmi-mohammadreza/robika-university-bot/blob/main/LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow.svg"></a>
     <a href="https://www.python.org/downloads/"><img alt="Python 3.10+" src="https://img.shields.io/badge/Python-3.10%2B-blue.svg"></a>
-    <a href="https://github.com/kharazmi-mohammadreza/robika-university-bot/security"><img alt="Security Audit" src="https://img.shields.io/badge/Security-Audited-orange.svg"></a>
+    <a href="https://github.com/kharazmi-mohammadreza/robika-university-bot/tree/main/security_audit"><img alt="Security Review Documentation" src="https://img.shields.io/badge/Security-Review%20Documented-yellow.svg"></a>
   </p>
 </div>
 
