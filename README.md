@@ -217,3 +217,10 @@ MIT License — آزاد برای استفاده، تغییر، و توزیع.
 - [shayanheidari01/NionBOT](https://github.com/shayanheidari01/NionBOT)
 
 <p align="center">ساخته شده با ❤️ برای جامعهٔ دانشگاهی فارسی‌زبان در روبیکا</p>
+
+
+---
+
+<p align="center">
+  <sub>Built by <b>Mohammadreza Kharazmi</b> — <a href="https://github.com/kharazmi-mohammadreza">XWORAZMI</a> · AI Specialist · AI-Assisted Software Development · Cybersecurity &amp; Network Security</sub>
+</p>
