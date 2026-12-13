@@ -5,7 +5,6 @@
   <p>
     <a href="https://github.com/kharazmi-mohammadreza/robika-university-bot/blob/main/LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow.svg"></a>
     <a href="https://www.python.org/downloads/"><img alt="Python 3.10+" src="https://img.shields.io/badge/Python-3.10%2B-blue.svg"></a>
-    <a href="https://github.com/kharazmi-mohammadreza/robika-university-bot/actions"><img alt="Build Status" src="https://img.shields.io/badge/Build-Passing-brightgreen.svg"></a>
     <a href="https://github.com/kharazmi-mohammadreza/robika-university-bot/security"><img alt="Security Audit" src="https://img.shields.io/badge/Security-Audited-orange.svg"></a>
   </p>
 </div>
@@ -58,7 +57,7 @@
 
 ## 🔐 امنیت
 
-این پروژه تحت **بررسی امنیتی کامل** قرار گرفته:
+این پروژه دارای مستندات بررسی امنیتی در محدوده مشخص است. این مستندات به‌تنهایی به معنای ممیزی جامع یا تأیید آمادگی تولید نیست:
 
 | بررسی | وضعیت |
 |--------|-------|
@@ -83,7 +82,7 @@
 
 ### پیش‌نیازها
 - Python 3.10+
-- توکن ربات روبیکا (از BotFather در روبیکا)
+- توکن ربات صادرشده از بستر رسمی مدیریت/توسعه ربات روبیکا؛ روش دریافت را با مستندات فعلی پلتفرم تطبیق دهید.
 - کلید API OpenRouter (اختیاری، برای AI)
 
 ### نصب
@@ -227,5 +226,5 @@ MIT License — آزاد برای استفاده، تغییر، و توزیع.
 ---
 
 <p align="center">
-  <sub>Built by <b>Mohammadreza Kharazmi</b> — <a href="https://github.com/kharazmi-mohammadreza">XWORAZMI</a> · AI Specialist · AI-Assisted Software Development · Cybersecurity &amp; Network Security</sub>
+  <sub>Built by <b>Mohammadreza Kharazmi</b> — <a href="https://github.com/kharazmi-mohammadreza">XWORAZMI</a> · AI-Assisted Software Development · Python · AI Systems · Security Learning</sub>
 </p>
