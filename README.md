@@ -1,6 +1,6 @@
 <div align="center">
-  <h1>🎓 Robika University Bot</h1>
-  <p><strong>ربات هوشمند دانشگاه برای روبیکا</strong> — جامع، ماژولار، و کاملاً فارسی</p>
+  <h1>🎓 University Smart Helpdesk — Rubika</h1>
+  <p><strong>دستیار مستقل هوشمند برای فرایندهای آموزشی و اداری</strong> در پیام‌رسان روبیکا — ماژولار و فارسی</p>
 
   <p>
     <a href="https://github.com/kharazmi-mohammadreza/robika-university-bot/blob/main/LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow.svg"></a>
@@ -156,9 +156,9 @@ python run.py
 
 ## 🧮 موتور محاسباتی
 
-این پروژه شامل جریان‌های محاسباتی قابل پیکربندی برای گروه‌های مختلف کاربری است. پارامترهای موجود در مخزن، داده‌های نمونه و قابل تنظیم‌اند و نباید بدون اعتبارسنجی مستقل به‌عنوان مرجع رسمی پرداخت استفاده شوند.
+این پروژه شامل جریان‌های محاسباتی قابل پیکربندی برای گروه‌های مختلف کاربری است. ارقام و پارامترهای محاسباتی بر پایه قوانین، تصویب‌نامه‌ها و بخشنامه‌های عمومیِ منتشرشده از سوی مراجع دولتی تعریف می‌شوند. برای هر مقدار باید مرجع، تاریخ اجرا و دامنه شمول مشخص باشد و پیش از استفاده عملی با آخرین ابلاغیه‌های معتبر تطبیق داده شود.
 
-قواعد، جداول یا فایل‌های منبع سازمانی را بدون مجوز صریح منتشر نکنید. جزئیات پیاده‌سازی در [`app/platforms/salary_bridge.py`](app/platforms/salary_bridge.py) و داده‌های نمونه در [`RAG/`](RAG/) قرار دارند.
+این محصول پروژه‌ای مستقل است و وابستگی یا تأیید رسمی از سوی هیچ دانشگاه مشخصی ندارد. جزئیات پیاده‌سازی در [`app/platforms/salary_bridge.py`](app/platforms/salary_bridge.py) و داده‌های محاسباتی در [`RAG/`](RAG/) قرار دارند.
 
 ---
 
@@ -206,7 +206,7 @@ MIT License — آزاد برای استفاده، تغییر، و توزیع.
 - [FrameworkPython/RubikaAdBlocker](https://github.com/FrameworkPython/RubikaAdBlocker)
 - [shayanheidari01/NionBOT](https://github.com/shayanheidari01/NionBOT)
 
-<p align="center">ساخته شده با ❤️ برای جامعهٔ دانشگاهی فارسی‌زبان در روبیکا</p>
+<p align="center">ساخته‌شده برای جامعهٔ آموزش عالی فارسی‌زبان در روبیکا</p>
 
 
 ---
