@@ -53,7 +53,7 @@ class AIClient:
             headers={
                 "Content-Type": "application/json",
                 "Authorization": f"Bearer {self.api_key}",
-                "HTTP-Referer": "https://github.com/XWORAZM/robika-university-bot",
+                "HTTP-Referer": "https://github.com/XWORAZMI/robika-university-bot",
                 "X-Title": "Robika Smart Helpdesk Rubika",
             },
             method="POST",

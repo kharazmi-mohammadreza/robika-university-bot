@@ -9,22 +9,22 @@
       "description": "4 potential hardcoded secret values detected",
       "details": [
         {
-          "file": "E:/Agent-Hermes/KNTU/Rubika-university-bot\\app\\main.py",
+          "file": "app\\main.py",
           "line": 74,
           "content": "api_key=settings.ai_api_key,"
         },
         {
-          "file": "E:/Agent-Hermes/KNTU/Rubika-university-bot\\app\\main.py",
+          "file": "app\\main.py",
           "line": 78,
           "content": "bot = RubikaAdapter(token=settings.rubika_token, secret=settings.rubika_secret)"
         },
         {
-          "file": "E:/Agent-Hermes/KNTU/Rubika-university-bot\\app\\main.py",
+          "file": "app\\main.py",
           "line": 78,
           "content": "bot = RubikaAdapter(token=settings.rubika_token, secret=settings.rubika_secret)"
         },
         {
-          "file": "E:/Agent-Hermes/KNTU/Rubika-university-bot\\app\\platforms\\rubika_adapter.py",
+          "file": "app\\platforms\\rubika_adapter.py",
           "line": 101,
           "content": "return BotClient(token=self.token)"
         }
@@ -36,7 +36,7 @@
       "category": "SQL Injection",
       "description": "SQL queries found - verify parameterized queries are used",
       "files": [
-        "E:/Agent-Hermes/KNTU/Rubika-university-bot\\app\\db\\database.py"
+        "app\\db\\database.py"
       ]
     }
   ],

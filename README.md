@@ -95,7 +95,12 @@ cd robika-university-bot
 
 # محیط مجازی (توصیه می‌شود)
 python -m venv .venv
-source .venv/bin/activate  # Windows: .venv\Scripts\activate
+# Windows (PowerShell):
+.\.venv\Scripts\Activate.ps1
+# Windows (Command Prompt):
+.venv\Scripts\activate.bat
+# Linux/macOS:
+source .venv/bin/activate
 
 # نصب وابستگی‌ها
 pip install -r requirements.txt
